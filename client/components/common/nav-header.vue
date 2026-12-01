@@ -573,4 +573,8 @@ export default {
   width: 22px;
 }
 
+.v-application .black {
+  background-color: #005ba8!important
+}
+
 </style>
