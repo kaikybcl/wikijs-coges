@@ -576,6 +576,7 @@ export default {
 .v-application .black {
   background-color: #005ba8!important;
 }
+
 .v-application .blue.darken-3 {
   background-color: #005ba8!important;
 }
@@ -590,6 +591,10 @@ export default {
 
 .v-application.admin .v-navigation-drawer__content .__view {
   background-color: #fff!important;
+}
+
+.v-application .v-size--default.primary {
+  background-color: #fcb240!important
 }
 
 
