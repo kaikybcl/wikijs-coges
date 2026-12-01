@@ -577,4 +577,12 @@ export default {
   background-color: #005ba8!important
 }
 
+.v-application .v-list--dense.primary {
+  background-color: #005ba8!important;
+}
+
+.v-application .v-navigation-drawer__content .__view {
+  background-color: #005ba8!important;
+}
+
 </style>
