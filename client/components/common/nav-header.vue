@@ -585,4 +585,10 @@ export default {
   background-color: #005ba8!important;
 }
 
+.v-application.admin .v-navigation-drawer__content .__view {
+  background-color: #fff!important;
+}
+
+
+
 </style>
